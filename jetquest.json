@@ -38,15 +38,5 @@
     "payload": "20ed63e6a8eae2aba339293333ca66eabb621cb24fd3ccab9eb9c174c6cd6f32",
     "edition": "2024",
     "date": "2026-12-22"
-  },
-  {
-    "id": "Jetquest_Fenix_A320_2027_Test",
-    "version": "0.2.0",
-    "size": 194876936,
-    "sha256": "43aac751c6c875f51e9e844a34228bd90edad2c4d17cfa7211f2a09f5efd72e0",
-    "manifest": "da671f4152ca3e843f660c55c33f4d50afdd05338d082552b1dc4974a4a321fe",
-    "payload": "eb563d16d946d2ed4041a62a9901f68bb00f997763157b3ca010c3af9c3dd701",
-    "edition": "2024",
-    "date": "2026-12-27"
   }
 ]
