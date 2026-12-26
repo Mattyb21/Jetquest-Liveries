@@ -9,4 +9,4 @@ Download a ZIP and extract its package folder into Community. The matching aircr
 
 ## Test liveries for MSFS 2024
 
-- [JetQuest Summer 2027 Fenix A320 IAE 0.1.0](https://github.com/Mattyb21/Jetquest-Liveries/releases/tag/Jetquest_Fenix_A320_2027_Test-v0.1.0) includes VH-JQA with wingtip fences and VH-JQB with sharklets. This separate prerelease tests exterior registration decals. In-simulator rendering is unconfirmed.
+- [JetQuest Summer 2027 Fenix A320 CFM 0.2.0](https://github.com/Mattyb21/Jetquest-Liveries/releases/tag/Jetquest_Fenix_A320_2027_Test-v0.2.0) includes VH-YIY with sharklets and VH-ORY with wingtip fences. This separate prerelease replaces the two test aircraft from 0.1.0. In-simulator decal rendering is unconfirmed.
