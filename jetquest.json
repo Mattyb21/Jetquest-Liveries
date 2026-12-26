@@ -1,0 +1,42 @@
+[
+  {
+    "id": "Jetquest_FBW_A32NX",
+    "version": "1.0.2",
+    "size": 55147568,
+    "sha256": "8909891528beafd1615c78c23457bc6a99a7d83f0e1af3e12ba49d807d2b353d",
+    "manifest": "34849f43bbf115fcb45e354e92e630811f60718a07d1ec238a3e3929d428f096",
+    "payload": "cc4f38d8fd3dce6f2a6bf53a60677ed76527824a74c01c516aded8544fd0969e",
+    "edition": "",
+    "date": "2026-12-23"
+  },
+  {
+    "id": "Jetquest_Fenix_a32X",
+    "version": "1.0.5",
+    "size": 470131380,
+    "sha256": "d7bce90d35843ee938a8a8d0ded665718514d843dd8dad853cd85a0bfd05b89a",
+    "manifest": "77d320e3ef0bdc4f990c88aad93aeffac7ba17457140beedd45d8debf52feb3a",
+    "payload": "eecf3872209c1f9e30deb472482ca8aba3c2f629275ce8f7439ce2df251e602d",
+    "edition": "",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "Jetquest_Ini_A35X_V2",
+    "version": "2.0.2",
+    "size": 106935462,
+    "sha256": "ce0d670616cb3c8f20f8c05804385d87043e40ee4247eb28eb2fa31f3f6ff13d",
+    "manifest": "72e94fd10e2d8516d46ee969cb6c0caea81eccce8ee145c9ae6ca622ba93cfbb",
+    "payload": "811e3e42ff3fd1118d22b6b1138a57f2582cd0d79915fc759ed07d63079bbc10",
+    "edition": "2024",
+    "date": "2026-12-22"
+  },
+  {
+    "id": "Jetquest_PMDG_77W",
+    "version": "1.0.3",
+    "size": 151783722,
+    "sha256": "184162239dee9f180cb8694ffe296669d32a159003ecf1b23e5e6cba6d83ec3b",
+    "manifest": "a8f96f10ef65f1e0138e91d4e5dc4ee6b6ce127d7f37f58b0514ab5d07be5263",
+    "payload": "20ed63e6a8eae2aba339293333ca66eabb621cb24fd3ccab9eb9c174c6cd6f32",
+    "edition": "2024",
+    "date": "2026-12-22"
+  }
+]
