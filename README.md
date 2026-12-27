@@ -4,5 +4,5 @@ Download a ZIP and extract its package folder into Community. The matching aircr
 
 - [Jetquest_FBW_A32NX 1.0.3](https://github.com/Mattyb21/Jetquest-Liveries/releases/download/Jetquest_FBW_A32NX-v1.0.3/Jetquest_FBW_A32NX.zip)
 - [Jetquest_Fenix_a32X 1.0.9](https://github.com/Mattyb21/Jetquest-Liveries/releases/download/Jetquest_Fenix_a32X-v1.0.9/Jetquest_Fenix_a32X.zip)
-- [Jetquest_Ini_A35X_V2 2.0.3](https://github.com/Mattyb21/Jetquest-Liveries/releases/download/Jetquest_Ini_A35X_V2-v2.0.3/Jetquest_Ini_A35X_V2.zip)
+- [Jetquest_Ini_A35X_V2 2.0.4](https://github.com/Mattyb21/Jetquest-Liveries/releases/download/Jetquest_Ini_A35X_V2-v2.0.4/Jetquest_Ini_A35X_V2.zip)
 - [Jetquest_PMDG_77W 1.0.4](https://github.com/Mattyb21/Jetquest-Liveries/releases/download/Jetquest_PMDG_77W-v1.0.4/Jetquest_PMDG_77W.zip)
