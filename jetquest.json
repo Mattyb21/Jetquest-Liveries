@@ -11,11 +11,11 @@
   },
   {
     "id": "Jetquest_Fenix_a32X",
-    "version": "1.0.7",
-    "size": 650767580,
-    "sha256": "fa44b14c7d70d565d924f57ebc73dd57c273774a7b2171123691ca9b350ff299",
-    "manifest": "a79bda3b3f68c581096a0697445732f8fade5ee4f2697d43ec78d9498ee73cc3",
-    "payload": "799806521e2f5b4d15814a60b4786e570ed3173ba8078ee751bd110e92b93c3c",
+    "version": "1.0.9",
+    "size": 187048515,
+    "sha256": "fc28a829bfa21cf97cf40e1bba4bbd455cb9ff0bcd92a5c7a71d8e2b32e5ea54",
+    "manifest": "7fe07e1b8258d735096190e194220616247d07175d2afebe8ed29550f14bda76",
+    "payload": "829cc5af20dd06650007209dff9e6185be9ffd2f7821b70329012a52c4baff4b",
     "edition": "",
     "date": "2026-12-27"
   },
