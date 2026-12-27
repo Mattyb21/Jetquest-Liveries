@@ -1,11 +1,11 @@
 [
   {
     "id": "Jetquest_FBW_A32NX",
-    "version": "1.0.3",
-    "size": 43448968,
-    "sha256": "b6c7c281084c6c145c375ef8c754ded0e93c7e990e6c5b417703c1c89d282178",
-    "manifest": "447539e1e068af0d1429eb98616b9f4851e649286e97067d2c0794bb422e9af9",
-    "payload": "880ef521218411281e45a3794f008b4c90c9dd337928e9ac416b280855b55088",
+    "version": "1.0.4",
+    "size": 43447491,
+    "sha256": "054644ff09a55fbed36c8862cd96d3faa0d2ebf4dba806f095dd58eb36620760",
+    "manifest": "f927852136662d6e0295a6e3f07f3830607c34ed667884be174abcfb4f88f545",
+    "payload": "975a179976af842c59cf595aad12b7a3c531d7ffd9f1c37a26bc88e6e2d642c3",
     "edition": "",
     "date": "2026-12-27"
   },
