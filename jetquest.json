@@ -31,12 +31,12 @@
   },
   {
     "id": "Jetquest_PMDG_77W",
-    "version": "1.0.3",
-    "size": 151783722,
-    "sha256": "184162239dee9f180cb8694ffe296669d32a159003ecf1b23e5e6cba6d83ec3b",
-    "manifest": "a8f96f10ef65f1e0138e91d4e5dc4ee6b6ce127d7f37f58b0514ab5d07be5263",
-    "payload": "20ed63e6a8eae2aba339293333ca66eabb621cb24fd3ccab9eb9c174c6cd6f32",
+    "version": "1.0.4",
+    "size": 139170135,
+    "sha256": "e24fd1618b87ca02162904c45e575d1ee77e02a3512f84f281ace806f3113254",
+    "manifest": "7367d623800ee438202c084f21b7b92aed09ac4e57e5b20399352aa36ffcfc6f",
+    "payload": "dd47e9ca2cc267e7bfab3d30eaae4bb99857f272a0bbe44edcd61049c183c2fd",
     "edition": "2024",
-    "date": "2026-12-22"
+    "date": "2026-12-27"
   }
 ]
