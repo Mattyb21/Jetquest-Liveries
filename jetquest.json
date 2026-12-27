@@ -21,11 +21,11 @@
   },
   {
     "id": "Jetquest_Ini_A35X_V2",
-    "version": "2.0.3",
-    "size": 62920267,
-    "sha256": "8fa964109f2b5d107c39d0d7ad30f7f85743516864e1a93c5fa08c8c5dafc26d",
-    "manifest": "43e7990ed64800c0d86b110dfd50c58c8ca174d8adc49493f3d2702169644f3b",
-    "payload": "616894ef4a9095fff86f37be4a8de6fbb7a7988a81257ff92a6edd80e92f4546",
+    "version": "2.0.4",
+    "size": 62747839,
+    "sha256": "9736df044cf4e3043a8b0d542fc83b76dbe1fab066cf333567166d8e8e052b01",
+    "manifest": "ab55b2605805a7e990b39f8bece86da10b82c15e7c7a94922afaf58287357638",
+    "payload": "54404de1621af6663d4b4e6caf0e6adff2864c81012adcb8c364d704effc96c0",
     "edition": "2024",
     "date": "2026-12-27"
   },
