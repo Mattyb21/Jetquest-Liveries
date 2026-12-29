@@ -1,0 +1,12 @@
+[
+  {
+    "id": "HayAviation_Ini_A320neo",
+    "version": "0.1.3",
+    "size": 2315353,
+    "sha256": "28ec8a05878d65f24e89573fab7eeda6ca3989eef921c8f0552d9a77d9509766",
+    "manifest": "d9ef0e9000ade880a34198466ad8e0cb9e30afdc09d33d7bde6d9efcd44a03c9",
+    "payload": "7139006d59ee0f312a870b327ba5613e380d9d54b9fc93ef8f297618e31dbd93",
+    "edition": "2024",
+    "date": "2026-12-29"
+  }
+]
